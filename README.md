@@ -1,17 +1,17 @@
 # Vocabolario Cherubini — digital edition
 
-[![GitHub Pages deploy](https://img.shields.io/github/actions/workflow/status/krishnapilato/cherubini-digital-edition/deploy-web.yml?branch=main&label=GitHub%20Pages&logo=github)](https://github.com/krishnapilato/cherubini-digital-edition/actions/workflows/deploy-web.yml)
-[![Latest release](https://img.shields.io/github/v/release/krishnapilato/cherubini-digital-edition?label=release&logo=github)](https://github.com/krishnapilato/cherubini-digital-edition/releases/latest)
+[![GitHub Pages deploy](https://img.shields.io/github/actions/workflow/status/krishnapilato/cherubini/deploy-web.yml?branch=main&label=GitHub%20Pages&logo=github)](https://github.com/krishnapilato/cherubini/actions/workflows/deploy-web.yml)
+[![Latest release](https://img.shields.io/github/v/release/krishnapilato/cherubini?label=release&logo=github)](https://github.com/krishnapilato/cherubini/releases/latest)
 
-![Java](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini-digital-edition%2Fmain%2F.github%2Fworkflows%2Frelease-desktop.yml&search=jdk-%28%5B%5Cd.%5D%2B%29_windows&replace=%241&label=Java&logo=openjdk&logoColor=white&color=ED8B00)
-![JavaFX](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini-digital-edition%2Fmain%2Fdesktop%2Fpom.xml&search=%3Cjavafx%5C.version%3E%28%5B%5Cd.%5D%2B%29%3C&replace=%241&label=JavaFX&color=1565C0)
-![Maven](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini-digital-edition%2Fmain%2Fdesktop%2F.mvn%2Fwrapper%2Fmaven-wrapper.properties&search=apache-maven-%28%5B%5Cd.%5D%2B%29-bin&replace=%241&label=Maven&logo=apachemaven&logoColor=white&color=C71A36)
-![Node.js](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini-digital-edition%2Fmain%2Fweb%2F.node-version&search=%28%5B%5Cd.%5D%2B%29&replace=%241&label=Node.js&logo=nodedotjs&logoColor=white&color=5FA04E)
-![React](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini-digital-edition%2Fmain%2Fweb%2Fpackage-lock.json&query=%24.packages%5B%27node_modules%2Freact%27%5D.version&label=React&logo=react&logoColor=61DAFB&color=20232A)
-![TypeScript](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini-digital-edition%2Fmain%2Fweb%2Fpackage-lock.json&query=%24.packages%5B%27node_modules%2Ftypescript%27%5D.version&label=TypeScript&logo=typescript&logoColor=white&color=3178C6)
-![Vite](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini-digital-edition%2Fmain%2Fweb%2Fpackage-lock.json&query=%24.packages%5B%27node_modules%2Fvite%27%5D.version&label=Vite&logo=vite&logoColor=white&color=646CFF)
-![GSAP](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini-digital-edition%2Fmain%2Fweb%2Fpackage-lock.json&query=%24.packages%5B%27node_modules%2Fgsap%27%5D.version&label=GSAP&logo=gsap&logoColor=white&color=0AE448)
-![Lenis](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini-digital-edition%2Fmain%2Fweb%2Fpackage-lock.json&query=%24.packages%5B%27node_modules%2Flenis%27%5D.version&label=Lenis&color=17191A)
+![Java](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini%2Fmain%2F.github%2Fworkflows%2Frelease-desktop.yml&search=jdk-%28%5B%5Cd.%5D%2B%29_windows&replace=%241&label=Java&logo=openjdk&logoColor=white&color=ED8B00)
+![JavaFX](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini%2Fmain%2Fdesktop%2Fpom.xml&search=%3Cjavafx%5C.version%3E%28%5B%5Cd.%5D%2B%29%3C&replace=%241&label=JavaFX&color=1565C0)
+![Maven](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini%2Fmain%2Fdesktop%2F.mvn%2Fwrapper%2Fmaven-wrapper.properties&search=apache-maven-%28%5B%5Cd.%5D%2B%29-bin&replace=%241&label=Maven&logo=apachemaven&logoColor=white&color=C71A36)
+![Node.js](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini%2Fmain%2Fweb%2F.node-version&search=%28%5B%5Cd.%5D%2B%29&replace=%241&label=Node.js&logo=nodedotjs&logoColor=white&color=5FA04E)
+![React](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini%2Fmain%2Fweb%2Fpackage-lock.json&query=%24.packages%5B%27node_modules%2Freact%27%5D.version&label=React&logo=react&logoColor=61DAFB&color=20232A)
+![TypeScript](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini%2Fmain%2Fweb%2Fpackage-lock.json&query=%24.packages%5B%27node_modules%2Ftypescript%27%5D.version&label=TypeScript&logo=typescript&logoColor=white&color=3178C6)
+![Vite](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini%2Fmain%2Fweb%2Fpackage-lock.json&query=%24.packages%5B%27node_modules%2Fvite%27%5D.version&label=Vite&logo=vite&logoColor=white&color=646CFF)
+![GSAP](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini%2Fmain%2Fweb%2Fpackage-lock.json&query=%24.packages%5B%27node_modules%2Fgsap%27%5D.version&label=GSAP&logo=gsap&logoColor=white&color=0AE448)
+![Lenis](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkrishnapilato%2Fcherubini%2Fmain%2Fweb%2Fpackage-lock.json&query=%24.packages%5B%27node_modules%2Flenis%27%5D.version&label=Lenis&color=17191A)
 
 **What did a Milanese craftsman call the iron that holds the logs in the fireplace?** *Brandenàa*. The word sits in a nineteenth-century vocabulary, and to find it on paper you would have to know it already.
 
@@ -21,8 +21,8 @@ This app turns the question around: you write what you know, and it finds the wo
 
 | | |
 |---|---|
-| **Use it now** | [Open the web edition](https://krishnapilato.github.io/cherubini-digital-edition/): nothing to install, on a computer or a phone |
-| **Keep it on your PC** | [Download the Windows edition](https://github.com/krishnapilato/cherubini-digital-edition/releases/latest): works offline, Java included |
+| **Use it now** | [Open the web edition](https://krishnapilato.github.io/cherubini/): nothing to install, on a computer or a phone |
+| **Keep it on your PC** | [Download the Windows edition](https://github.com/krishnapilato/cherubini/releases/latest): works offline, Java included |
 
 ## What is it?
 
@@ -108,7 +108,7 @@ npm ci
 npm run dev
 ```
 
-`npm run dev` runs every check first, then opens at <http://localhost:5173/cherubini-digital-edition/>. `npm run check` runs the checks alone. The interface tests need Chrome.
+`npm run dev` runs every check first, then opens at <http://localhost:5173/cherubini/>. `npm run check` runs the checks alone. The interface tests need Chrome.
 
 **Desktop**, with Oracle JDK 27.0.1.1; Maven 3.10.3 comes with the project:
 

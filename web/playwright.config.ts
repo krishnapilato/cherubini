@@ -1,6 +1,6 @@
 import { defineConfig } from "@playwright/test";
 
-const URL = "http://localhost:4174/cherubini-digital-edition/";
+const URL = "http://localhost:4174/cherubini/";
 const CI = Boolean(process.env.CI);
 
 // Interface tests run against the production build (npm run build) in the installed Chrome, so no browser has to be downloaded.

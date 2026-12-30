@@ -4,7 +4,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { extname, join } from "node:path";
 import { defineConfig, type Plugin } from "vite";
 
-const BASE = "/cherubini-digital-edition/";
+const BASE = "/cherubini/";
 const GUIDE = join(import.meta.dirname, "..", "guide");
 const GUIDE_PATH = `${BASE}guida/`;
 

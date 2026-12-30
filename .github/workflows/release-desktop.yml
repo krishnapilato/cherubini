@@ -127,7 +127,7 @@ jobs:
 
             Scarica `${{ env.ZIP }}`, estrai lo zip e apri **Cherubini**. Funziona su Windows 11.
 
-            Su Mac o Linux usa la [versione web](https://krishnapilato.github.io/cherubini-digital-edition/).
+            Su Mac o Linux usa la [versione web](https://krishnapilato.github.io/cherubini/).
 
             L'app non è firmata digitalmente, quindi al primo avvio Windows chiede conferma: *Ulteriori informazioni* → *Esegui comunque*.
 
